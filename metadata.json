@@ -1,0 +1,5 @@
+{
+  "name": "Smart PDF Question Generator",
+  "description": "An AI-powered tool that transforms your PDF documents into smart study questions and answers with multiple modes including ordered, random, and rephrased versions.",
+  "requestFramePermissions": []
+}
